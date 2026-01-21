@@ -1,2 +1,2 @@
 # codewars-challenges
-Сдесь хранится решение задач на Codewors
+Здесь хранится решение задач на Codewors
